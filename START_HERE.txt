@@ -1,0 +1,73 @@
+KANHAIYA EYE CARE & OPTICAL - CATALOG WEBSITE (see README.md)
+===================================
+
+HOW TO RUN (3 steps)
+--------------------
+1. Extract this zip (right-click > Extract All). Do not run it from inside the zip.
+2. Windows : double-click  START_WINDOWS.bat
+   Mac/Linux: open Terminal in this folder and run  ./start_mac_linux.sh
+   (First time it installs what it needs and needs internet. Later starts take 2 seconds.)
+3. Your browser opens by itself. If not, open  http://127.0.0.1:5000
+
+If Python is missing, the window tells you what to do: install it from python.org and
+tick "Add python.exe to PATH". Then double-click the start file again.
+
+To stop the website: close the black window, or press Ctrl+C in it.
+
+
+WEBSITE AND OWNER AREA
+----------------------
+Website     http://127.0.0.1:5000
+Owner area  http://127.0.0.1:5000/owner/login
+First login  username: owner     password: owner123
+CHANGE THE PASSWORD at once: Owner area > Password.
+
+
+WHAT THE OWNER CAN DO
+---------------------
+Reach       people today, 7 or 30 days, who came back, pages, where visitors come from, WhatsApp / call taps
+Enquiries   messages and home-visit requests; call or WhatsApp the customer; mark done
+Products    add / edit / hide / delete products with photos (watches, clocks, eyewear)
+Shop details phone, WhatsApp number, addresses, opening hours, About text, social links
+Password    change the owner password
+
+
+TO TEST THE REACH NUMBERS
+-------------------------
+Open the website in a private/incognito window, click some pages and the WhatsApp button, then look at
+Owner area > Reach. Your own visits do not count while you are logged in as owner.
+
+
+SEE IT ON YOUR PHONE (same Wi-Fi)
+---------------------------------
+Windows: open Command Prompt in this folder and run:   set HOST=0.0.0.0 && .venv\Scripts\python.exe app.py
+Then on the phone open  http://YOUR-COMPUTER-IP:5000   (find the IP with the command  ipconfig).
+
+
+THINGS TO CHECK BEFORE REAL USE
+-------------------------------
+1. Change the owner password.
+2. Homepage pictures and the 14 starter products load from the old kanhaeyecare.com site. If that site is
+   switched off, they will show "Photo coming soon". Upload your own photos in Owner area > Products.
+3. The 6 eyewear items are called "Premium Frame 1" etc. Rename them in Owner area > Products.
+4. Phone, address, email and social links are still the old shop's. Change them in Owner area > Shop details.
+   (The homepage footer text is inside pages/home.html.)
+5. The second phone number on the homepage "Click here" button is +91 70423 06449. Check it is correct.
+6. WhatsApp number defaults to 919313456449. Change it in Owner area > Shop details if different.
+
+
+PUTTING IT ON THE INTERNET
+--------------------------
+You need hosting (a small VPS, or a Python host). See README.md, section "Put it online".
+Back up two things regularly: the file shop.db and the folder static/uploads.
+
+
+FOLDER GUIDE
+------------
+app.py            the whole website program
+pages/home.html   your original homepage (fixed and renamed)
+templates/        all other pages          static/  styles, banners, logo, uploaded photos
+original/         your untouched uploaded file
+docs/             hero banner copy-paste code
+make_banners.py   re-creates the logo and banners        build_home.py  re-builds home page from original/
+shop.db           created on first run (visits, enquiries, products)

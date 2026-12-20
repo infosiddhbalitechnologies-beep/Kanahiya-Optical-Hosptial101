@@ -1,0 +1,244 @@
+[
+ {
+  "name": "Single Vision Lenses (Clear)",
+  "category": "singlevision",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Everyday single vision lenses for distance or reading glasses, made to your prescription. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/single-vision-clear.webp"
+ },
+ {
+  "name": "High-Index Thin Lenses",
+  "category": "highindex",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Thinner, lighter lenses that suit stronger prescriptions and keep the edge slim. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/high-index-thin.webp"
+ },
+ {
+  "name": "Progressive Lenses",
+  "category": "progressive",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "No-line multifocal lenses that give clear distance, intermediate and near vision in one pair. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/progressive.webp"
+ },
+ {
+  "name": "Bifocal Lenses",
+  "category": "progressive",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Lenses with a distance part and a reading segment, with a visible dividing line. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/bifocal.webp"
+ },
+ {
+  "name": "Photochromic (Light-Adaptive) Lenses",
+  "category": "photochromic",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Lenses that stay clear indoors and darken outdoors in sunlight, so one pair works in both places. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/photochromic.webp"
+ },
+ {
+  "name": "ZEISS Single Vision Lenses",
+  "category": "zeiss",
+  "brand": "ZEISS",
+  "price": null,
+  "sale_price": null,
+  "description": "ZEISS single vision lenses made to your prescription. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/single-vision-zeiss.webp"
+ },
+ {
+  "name": "ZEISS SmartLife Progressive Lenses",
+  "category": "zeiss",
+  "brand": "ZEISS",
+  "price": null,
+  "sale_price": null,
+  "description": "ZEISS SmartLife progressive lenses, personalised lenses for connected, on-the-move lifestyles. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/progressive-zeiss.webp"
+ },
+ {
+  "name": "ZEISS DuraVision Plus BlueProtect Lenses",
+  "category": "zeiss",
+  "brand": "ZEISS",
+  "price": null,
+  "sale_price": null,
+  "description": "ZEISS blue-violet light blocking coating solution for your lenses. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/blue-cut-zeiss.webp"
+ },
+ {
+  "name": "Prime Single Vision Lenses",
+  "category": "prime",
+  "brand": "Prime",
+  "price": null,
+  "sale_price": null,
+  "description": "Prime single vision lenses. Ask the shop for details and the ranges available. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/single-vision-prime.webp"
+ },
+ {
+  "name": "Prime Progressive Lenses",
+  "category": "prime",
+  "brand": "Prime",
+  "price": null,
+  "sale_price": null,
+  "description": "Prime progressive (no-line) lenses. Ask the shop for details and the ranges available. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/progressive-prime.webp"
+ },
+ {
+  "name": "Crizal Sapphire HR Lenses",
+  "category": "crizal",
+  "brand": "Crizal",
+  "price": null,
+  "sale_price": null,
+  "description": "Crizal Sapphire HR no-glare lenses that shield against reflections, scratches, smudges and UV light. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/antiglare-coating.webp"
+ },
+ {
+  "name": "Crizal Prevencia Lenses",
+  "category": "crizal",
+  "brand": "Crizal",
+  "price": null,
+  "sale_price": null,
+  "description": "Crizal Prevencia selectively filters part of the blue-violet light while letting essential light pass through. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/antiglare-blue.webp"
+ },
+ {
+  "name": "Crizal Rock Lenses",
+  "category": "crizal",
+  "brand": "Crizal",
+  "price": null,
+  "sale_price": null,
+  "description": "Crizal Rock no-glare lenses with strong scratch and smudge resistance. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/scratch-resistant.webp"
+ },
+ {
+  "name": "Soft Contact Lenses (Monthly)",
+  "category": "contact",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Soft contact lenses for regular wear, replaced on a schedule. Ask us for brands and powers. Please get an eye test before buying.",
+  "image_url": "/static/photos/lenses/contact-soft.webp"
+ },
+ {
+  "name": "Daily Disposable Contact Lenses",
+  "category": "contact",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "A fresh pair every day with no cleaning needed. Ask us for brands and powers. Please get an eye test before buying.",
+  "image_url": "/static/photos/lenses/contact-daily.webp"
+ },
+ {
+  "name": "Coloured Contact Lenses",
+  "category": "contact",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Coloured contact lenses to change your look, with or without power. Please get an eye test before buying.",
+  "image_url": "/static/photos/lenses/contact-colour.webp"
+ },
+ {
+  "name": "Blue-Cut Lenses (Single Vision)",
+  "category": "bluecut",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Lenses that filter part of the blue light from phones and computers, for comfort during long screen hours. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/blue-cut.webp"
+ },
+ {
+  "name": "Blue-Cut Lenses with Anti-Glare",
+  "category": "bluecut",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Blue-cut lenses with an anti-glare coating for screen work and night driving. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/blue-cut-antiglare.webp"
+ },
+ {
+  "name": "Digital / Freeform Lenses",
+  "category": "digital",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Digitally surfaced (freeform) lenses, shaped point by point to your prescription and frame for wider, clearer vision. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/digital-freeform.webp",
+  "since": 2
+ },
+ {
+  "name": "Anti-Reflective (Anti-Glare) Lenses",
+  "category": "antiglare",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Lenses with an anti-reflective coating that reduces reflections from headlights, screens and lights, and makes the lenses look clearer. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/antiglare-night.webp",
+  "since": 2
+ },
+ {
+  "name": "Polarized Prescription Lenses",
+  "category": "polarized",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Polarized lenses that cut glare from water, roads and other shiny surfaces. Useful for driving and outdoor use. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/polarized.webp",
+  "since": 2
+ },
+ {
+  "name": "Aspheric Lenses",
+  "category": "aspheric",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Lenses with a flatter, aspheric curve that look slimmer and sit closer to the face than conventional lenses. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/aspheric.webp",
+  "since": 2
+ },
+ {
+  "name": "Computer / Office Lenses",
+  "category": "officelens",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Lenses for desk and screen work, made for comfortable focus at computer and arm's-length distances. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/office.webp",
+  "since": 2
+ },
+ {
+  "name": "Reading Lenses",
+  "category": "reading",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Single vision lenses for close-up reading and near work. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/reading.webp",
+  "since": 2
+ },
+ {
+  "name": "Kids' Impact-Resistant Lenses",
+  "category": "kidslens",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Tough lenses for children's glasses, made to your child's prescription. A children's eye test is advised first. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/kids.webp",
+  "since": 2
+ },
+ {
+  "name": "UV-Protection Lenses",
+  "category": "uvprotect",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Clear lenses with UV protection to help shield the eyes from ultraviolet light. Ask us for the current price and available powers.",
+  "image_url": "/static/photos/lenses/uv-protection.webp",
+  "since": 2
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Frame with Blue Cut Lens",
+  "category": "bluecut",
+  "brand": "",
+  "price": 1500,
+  "sale_price": null,
+  "description": "Frame with blue cut lens at Rs 1500, as advertised on the shop's offer banner. Please confirm the current price with the shop.",
+  "image_url": "/static/photos/cards/blue-cut-frames.webp"
+ },
+ {
+  "name": "Plastic Frames Collection",
+  "category": "unbranded",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Full-rim plastic frames in black, clear and colours, on display in the shop. Ask us to try any frame.",
+  "image_url": "/static/photos/cards/plastic-frames.webp"
+ },
+ {
+  "name": "Sunglasses Collection",
+  "category": "sunglasses",
+  "brand": "",
+  "price": null,
+  "sale_price": null,
+  "description": "Round, aviator and square sunglasses with tinted and gradient lenses.",
+  "image_url": "/static/photos/cards/sunglasses.webp"
+ },
+ {
+  "name": "David Parker Metal Frames",
+  "category": "davidparker",
+  "brand": "David Parker",
+  "price": null,
+  "sale_price": null,
+  "description": "Metal and half-rim frames from David Parker, in black, silver, gold and grey. Come in to try them.",
+  "image_url": "/static/photos/cards/david-parker-metal.webp"
+ },
+ {
+  "name": "David Parker Kids Frames",
+  "category": "davidparker",
+  "brand": "David Parker",
+  "price": null,
+  "sale_price": null,
+  "description": "Colourful full-rim plastic frames from David Parker in clear, black and blue.",
+  "image_url": "/static/photos/cards/david-parker-kids.webp"
+ }
+]
